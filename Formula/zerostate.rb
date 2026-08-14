@@ -1,8 +1,8 @@
 class Zerostate < Formula
   desc "CLI for 0state — governance by the miners of frankcoin"
   homepage "https://0state.website"
-  url "https://github.com/maxtindall/0state/archive/refs/tags/cli-v1.1.0.tar.gz"
-  sha256 "a06f8fb4ef6cd89963358d6d76ce524fcbb8438881c3457c69154267c03067d4"
+  url "https://github.com/maxtindall/0state/archive/refs/tags/cli-v1.2.0.tar.gz"
+  sha256 "c47513cb5ead26d18037f318f980608a9958503b5fd7f1513a162edd58108d6e"
   license "MIT"
 
   depends_on "node"
