@@ -7,8 +7,8 @@
 class Frankcoin < Formula
   desc "Mine franks on your own machine (proof-of-work CLI miner)"
   homepage "https://github.com/maxtindall/frankcoin"
-  url "https://github.com/maxtindall/frankcoin/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "133c374c32d409dc057d1839a4b27e513a5377736aa6f4d0a5135201c8864fa4"
+  url "https://github.com/maxtindall/frankcoin/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "effd96eb5e45dc319a3e2d5672e0d55a4cc04221be7eaa861936435ae731f246"
   license "MIT"
   head "https://github.com/maxtindall/frankcoin.git", branch: "main"
 

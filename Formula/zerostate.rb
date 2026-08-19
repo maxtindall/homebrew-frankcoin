@@ -1,8 +1,8 @@
 class Zerostate < Formula
-  desc "CLI for 0state — governance by the miners of frankcoin"
+  desc "Terminal and STATE miner for 0state — a communist DAO of the miners of STATE"
   homepage "https://0state.website"
-  url "https://github.com/maxtindall/0state/archive/refs/tags/cli-v1.2.0.tar.gz"
-  sha256 "c47513cb5ead26d18037f318f980608a9958503b5fd7f1513a162edd58108d6e"
+  url "https://github.com/maxtindall/0state/archive/refs/tags/cli-v2.0.0.tar.gz"
+  sha256 "8f3b0b2d469fb84a0640cc20b29e97fc48e25e79f3a34e0612bd5199bd3b0235"
   license "MIT"
 
   depends_on "node"
@@ -12,9 +12,15 @@ class Zerostate < Formula
       system "npm", "install"
       libexec.install Dir["*"]
     end
+    # the terminal
     (bin/"0state").write <<~SH
       #!/bin/bash
       exec "#{Formula["node"].opt_bin}/node" "#{libexec}/0state.mjs" "$@"
+    SH
+    # the STATE miner — mine STATE to earn 0state citizenship
+    (bin/"statemine").write <<~SH
+      #!/bin/bash
+      exec "#{Formula["node"].opt_bin}/node" "#{libexec}/mine.mjs" "$@"
     SH
   end
 
